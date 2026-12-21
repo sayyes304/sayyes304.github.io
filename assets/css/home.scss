@@ -121,7 +121,18 @@ p { margin: 0; text-wrap: pretty; }
 .card { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); }
 
 /* News / dated lists */
-.news-list { overflow: hidden; }
+/* Scrollable: shows ~4.5 items so the cut-off row hints there's more. */
+.news-list {
+  max-height: 15.5rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--rule) transparent;
+}
+.news-list::-webkit-scrollbar { width: 8px; }
+.news-list::-webkit-scrollbar-track { background: transparent; }
+.news-list::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 8px; border: 2px solid var(--surface); }
+.news-list::-webkit-scrollbar-thumb:hover { background: var(--muted); }
 .news {
   display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1.5rem;
   padding: 0.95rem 1.5rem; border-top: 1px solid var(--rule-soft);
