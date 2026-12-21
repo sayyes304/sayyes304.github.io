@@ -4,6 +4,13 @@
 me: "Sei Kang"
 
 featured:
+  - title: "How Relative Agent Contribution Shapes Human Collaborative Experience Across Task Difficulty Levels: Two VR Studies in Distinct Task Contexts"
+    venue: "ACM CHI 2027 (accepted)"
+    image: /images/CHI27_VA.png
+    authors: "Sei Kang, HyeongHwan Shin, Gun A. Lee, Mark Billinghurst, Soo-Hyung Kim, Hyung-Jeong Yang, Seungwon Kim"
+    # links:
+      # - { label: DOI, url: "" }
+
   - title: "Exploring the Effects of Support Type and Task Difficulty for Virtual Assistants as Social Companions"
     venue: "ACM CHI 2026"
     image: /images/CHI26_VA.png
